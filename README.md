@@ -1,6 +1,6 @@
 # Hi, I'm Sravan Sanathanam
 
-I'm a Ph.D. researcher in Plant Molecular Biology and Genomics at Alabama A&M University, with a minor in Bioinformatics. My research focuses on how plants respond to biotic and abiotic stress at the molecular level, with a focus on gene regulation, host–microbe interactions, and stress-responsive transcriptomic signatures. My work bridges wet-lab molecular biology with computational genomics pipelines.
+I'm a Ph.D. researcher in Plant Molecular Biology, Genomics and Bioinforamtics at Alabama A&M University. My research focuses on how plants respond to biotic and abiotic stress at the molecular level, with a focus on gene regulation, host–microbe interactions, and stress-responsive transcriptomic signatures. My work bridges wet-lab molecular biology with computational genomics pipelines.
 
 🔬 **Research focus**
 - Stress-responsive gene expression and regulatory networks
